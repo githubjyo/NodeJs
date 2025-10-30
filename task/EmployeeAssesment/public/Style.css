@@ -1,0 +1,151 @@
+/* === GLOBAL STYLING === */
+body {
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* === MAIN CONTAINER === */
+.container {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  margin-top: 50px;
+  animation: fadeIn 0.8s ease;
+}
+
+/* === HEADINGS === */
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 600;
+  color: #343a40;
+}
+
+/* === BUTTON CUSTOMIZATION === */
+.btn-custom {
+  background-color: #4e73df;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 8px 18px;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  background-color: #2e59d9;
+  transform: scale(1.05);
+}
+
+/* === TABLE STYLING (EMPLOYEES PAGE) === */
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table thead {
+  background: #343a40;
+  color: #fff;
+}
+
+.table tbody tr:hover {
+  background-color: #f1f5ff;
+  transition: background 0.3s ease;
+}
+
+/* === NO RECORDS CARD === */
+.card-info {
+  border-left: 5px solid #4e73df;
+  background-color: #f8f9fc;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* === FORM STYLING (INDEX PAGE) === */
+form {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+form:hover {
+  transform: scale(1.01);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.form-label {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  padding: 10px;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #4e73df;
+  box-shadow: 0 0 5px rgba(78, 115, 223, 0.3);
+}
+
+/* === FORM BUTTONS === */
+.btn-primary {
+  background-color: #4e73df;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #2e59d9;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  border-radius: 25px;
+  padding: 10px 20px;
+  transition: 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #858796;
+  color: white;
+}
+
+/* === ANIMATIONS === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .container {
+    margin-top: 20px;
+    padding: 20px;
+  }
+
+  form {
+    padding: 20px;
+  }
+
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}

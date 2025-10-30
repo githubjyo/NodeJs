@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details Card</title>
+ 
+  <%-include('cdn.ejs')%>
+  
+  <style>
+    body {
+      background-color: #f8f9fa;
+      padding-top: 50px;
+    }
+    .card {
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+    }
+    .card-header {
+      background-color: #007bff;
+      color: white;
+      font-size: 1.5rem;
+      text-align: center;
+    }
+    .card-body {
+      padding: 20px;
+    }
+    .card-footer {
+      background-color: #f8f9fa;
+      border-top: 1px solid #ddd;
+    }
+    .btn-custom {
+      background-color: #007bff;
+      color: white;
+    }
+    .product-detail {
+      font-size: 1.1rem;
+    }
+    .product-category {
+      font-weight: bold;
+      color: #007bff;
+    }
+    .product-price {
+      color: #28a745;
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+    .product-quantity {
+      color: #dc3545;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <!-- Product Details Card -->
+        <div class="card">
+          <div class="card-header">
+            <h3><%-data.productName%></h3>
+          </div>
+          <div class="card-body">
+            <!-- Product Details -->
+            <p class="product-detail">
+              <span class="product-category">Category: </span> 
+              <span><%-data.category%></span>
+            </p>
+            <p class="product-detail">
+              <span class="product-category">Details: </span> 
+              <span><%=data.details %></span>
+            </p>
+            <p class="product-detail">
+              <span class="product-category">Price: </span> 
+              <span class="product-price"><%=data.price%></span>
+            </p>
+            <p class="product-detail">
+              <span class="product-category">Quantity: </span> 
+              <span class="product-quantity"><%=data.quantity%></span>
+            </p>
+          </div>
+          <div class="card-footer text-center">
+            <button class="btn btn-custom w-50">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

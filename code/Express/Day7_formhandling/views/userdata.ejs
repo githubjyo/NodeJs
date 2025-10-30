@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Card Styles */
+        .card {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px;
+            overflow: hidden;
+        }
+
+        .card-header {
+            background-color: #543ac8;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 24px;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        /* Data Item Styles */
+        .data-item {
+            margin-bottom: 15px;
+            font-size: 16px;
+            color: #333;
+        }
+
+        strong {
+            color: #3c0d9c;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="card">
+        <div class="card-header">
+            <h2>User Information</h2>
+        </div>
+        <div class="card-body">
+            <div class="data-item">
+                <strong>Username:</strong> <span id="userName"><%=data.userName%></span>
+            </div>
+            <div class="data-item">
+                <strong>Email:</strong> <span id="userEmail"><%=data.userEmail%></span>
+            </div>
+            <div class="data-item">
+                <strong>Password:</strong> <span id="userPass"><%=data.userPass%></span>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+</body>
+
+</html>
